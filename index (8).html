@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>sportHealth | Nutrition & Activity Analyzer</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    font-family:'Inter',sans-serif;
+    scroll-behavior:smooth;
+}
+
+.hero-bg{
+    background-image:
+    linear-gradient(to bottom right, rgba(17,24,39,0.88), rgba(17,24,39,0.95)),
+    url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80');
+
+    background-size:cover;
+    background-position:center;
+}
+
+</style>
+</head>
+
+<body class="bg-[#111827] text-white">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-[#111827]/90 backdrop-blur-lg border-b border-gray-800">
+
+<div class="max-w-7xl mx-auto flex justify-between items-center p-5">
+
+<div class="text-2xl font-black uppercase italic">
+sport<span class="text-gray-500">Health</span>
+</div>
+
+<div class="hidden md:flex gap-8 text-sm font-bold uppercase tracking-widest">
+
+<a href="#landing" class="hover:text-gray-400 transition">
+Home
+</a>
+
+<a href="#nutrition" class="hover:text-gray-400 transition">
+Nutrition
+</a>
+
+<a href="#analysis" class="hover:text-gray-400 transition">
+Analysis
+</a>
+
+<a href="#tracker" class="hover:text-gray-400 transition">
+Tracker
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- PAGE 1 -->
+<section id="landing" class="hero-bg min-h-screen flex items-center justify-center px-6">
+
+<div class="max-w-5xl text-center">
+
+<h1 class="text-5xl md:text-8xl font-black uppercase leading-none mb-6">
+
+ MOVE FAST.<br> <span class="text-gray-400">
+EAT SMART.
+</span>
+
+</h1>
+
+<p class="text-lg md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+
+Website analisis kesehatan untuk mengevaluasi aktivitas,
+kebutuhan nutrisi, kalori, protein, lemak, dan karbohidrat harian.
+
+</p>
+
+<div class="mt-12 bg-white/10 backdrop-blur-lg p-8 rounded-3xl border border-white/10 max-w-2xl mx-auto">
+
+<h2 class="text-2xl font-black uppercase mb-6">
+Join sportHealth
+</h2>
+
+<div class="grid md:grid-cols-2 gap-6">
+
+</div>
+
+<a href="#nutrition">
+
+<button class="mt-6 bg-white text-[#111827] px-8 py-4 rounded-xl font-black uppercase tracking-widest hover:bg-gray-300 transition">
+
+Mulai Analisis
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PAGE 2 -->
+<section id="nutrition" class="bg-[#f3f4f6] text-[#111827] py-24 px-6">
+
+<div class="max-w-7xl mx-auto">
+
+<h2 class="text-5xl font-black uppercase mb-16 border-l-8 border-[#111827] pl-4">
+
+Nutrition Blueprint
+
+</h2>
+
+<div class="grid md:grid-cols-2 gap-12">
+
+<div class="bg-white p-8 rounded-2xl shadow-xl border-b-4 border-green-500">
+
+<h3 class="text-3xl font-black uppercase mb-6 text-green-600">
+Recommended Foods
+</h3>
+
+<ul class="space-y-4 font-bold text-gray-700">
+
+<li>• Karbohidrat kompleks</li>
+<li>• Protein tanpa lemak</li>
+<li>• Lemak sehat</li>
+<li>• Sayur & buah</li>
+<li>• Air mineral 2–3 liter</li>
+
+</ul>
+
+</div>
+
+<div class="bg-white p-8 rounded-2xl shadow-xl border-b-4 border-red-500">
+
+<h3 class="text-3xl font-black uppercase mb-6 text-red-600">
+Avoid Excessive
+</h3>
+
+<ul class="space-y-4 font-bold text-gray-700">
+
+<li>• Gula berlebih</li>
+<li>• Gorengan</li>
+<li>• Fast food</li>
+<li>• Soda</li>
+<li>• Makanan ultra processed</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!-- DAILY RHYTHM -->
+
+<div class="mt-20">
+
+<h2 class="text-5xl font-black uppercase mb-16 text-right border-r-8 border-[#111827] pr-4">
+
+Daily Rhythm
+
+</h2>
+
+<div class="grid md:grid-cols-4 gap-6">
+
+<div class="bg-white p-8 rounded-2xl shadow-xl">
+
+<p class="text-sm font-bold text-gray-500">
+07:00
+</p>
+
+<h3 class="text-2xl font-black uppercase mt-3">
+Breakfast
+</h3>
+
+<p class="mt-4 text-gray-700">
+Oatmeal, telur, susu, buah.
+</p>
+
+</div>
+
+<div class="bg-white p-8 rounded-2xl shadow-xl">
+
+<p class="text-sm font-bold text-gray-500">
+12:30
+</p>
+
+<h3 class="text-2xl font-black uppercase mt-3">
+Lunch
+</h3>
+
+<p class="mt-4 text-gray-700">
+Nasi, ayam, sayur, air putih.
+</p>
+
+</div>
+
+<div class="bg-white p-8 rounded-2xl shadow-xl">
+
+<p class="text-sm font-bold text-gray-500">
+19:00
+</p>
+
+<h3 class="text-2xl font-black uppercase mt-3">
+Dinner
+</h3>
+
+<p class="mt-4 text-gray-700">
+Protein tinggi & karbohidrat kompleks.
+</p>
+
+</div>
+
+<div class="bg-[#111827] text-white p-8 rounded-2xl shadow-xl">
+
+<p class="text-sm font-bold text-gray-400">
+22:00 - 05:00
+</p>
+
+<h3 class="text-2xl font-black uppercase mt-3">
+Sleep
+</h3>
+
+<p class="mt-4 text-gray-300">
+Tidur ideal untuk recovery tubuh.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PAGE 3 -->
+<section id="analysis" class="py-24 px-6 bg-[#111827]">
+
+<div class="max-w-7xl mx-auto">
+
+<h2 class="text-5xl font-black uppercase mb-16 border-l-8 border-white pl-4">
+
+Body & Activity Analysis
+
+</h2>
+
+<div class="grid lg:grid-cols-2 gap-10">
+
+<!-- FORM -->
+<div class="bg-[#1f2937] p-8 rounded-3xl shadow-2xl">
+
+<div class="space-y-6">
+
+<div>
+<label class="block mb-2 font-bold uppercase text-sm">
+Nama
+</label>
+
+<input type="text" id="name"
+class="w-full p-4 rounded-xl bg-[#111827] border border-gray-700">
+</div>
+
+<div>
+<label class="block mb-2 font-bold uppercase text-sm">
+Usia
+</label>
+
+<input type="number" id="age"
+class="w-full p-4 rounded-xl bg-[#111827] border border-gray-700">
+</div>
+
+<div>
+<label class="block mb-2 font-bold uppercase text-sm">
+Tinggi Badan (cm)
+</label>
+
+<input type="number" id="height"
+class="w-full p-4 rounded-xl bg-[#111827] border border-gray-700">
+</div>
+
+<div>
+<label class="block mb-2 font-bold uppercase text-sm">
+Berat Badan (kg)
+</label>
+
+<input type="number" id="weight"
+class="w-full p-4 rounded-xl bg-[#111827] border border-gray-700">
+</div>
+
+<div>
+<label class="block mb-2 font-bold uppercase text-sm">
+Aktivitas Harian
+</label>
+
+<select id="activity"
+class="w-full p-4 rounded-xl bg-[#111827] border border-gray-700">
+
+<option value="1.2">Tidak Aktif</option>
+<option value="1.375">Aktivitas Ringan</option>
+<option value="1.55">Aktivitas Sedang</option>
+<option value="1.725">Aktivitas Berat</option>
+
+</select>
+</div>
+
+<div>
+<label class="block mb-2 font-bold uppercase text-sm">
+Kalori Hari Ini
+</label>
+
+<input type="number" id="dailyCalories"
+class="w-full p-4 rounded-xl bg-[#111827] border border-gray-700">
+</div>
+
+<div class="grid grid-cols-3 gap-4">
+
+<div>
+<label class="block mb-2 font-bold uppercase text-xs">
+Protein (g)
+</label>
+
+<input type="number" id="protein"
+class="w-full p-4 rounded-xl bg-[#111827] border border-gray-700">
+</div>
+
+<div>
+<label class="block mb-2 font-bold uppercase text-xs">
+Karbo (g)
+</label>
+
+<input type="number" id="carbs"
+class="w-full p-4 rounded-xl bg-[#111827] border border-gray-700">
+</div>
+
+<div>
+<label class="block mb-2 font-bold uppercase text-xs">
+Lemak (g)
+</label>
+
+<input type="number" id="fat"
+class="w-full p-4 rounded-xl bg-[#111827] border border-gray-700">
+</div>
+
+</div>
+
+<button
+onclick="analyzeHealth()"
+class="w-full bg-white text-[#111827] py-4 rounded-xl font-black uppercase tracking-widest hover:bg-gray-300 transition">
+
+Analyze Now
+
+</button>
+
+</div>
+
+</div>
+
+<!-- RESULT -->
+<div class="bg-white text-[#111827] p-8 rounded-3xl shadow-2xl">
+
+<h3 class="text-3xl font-black uppercase mb-8">
+Hasil Analisis
+</h3>
+
+<div id="result" class="space-y-5">
+
+<div class="bg-gray-100 p-5 rounded-xl">
+Silakan isi data terlebih dahulu.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PAGE 4 -->
+<section id="tracker" class="bg-[#f3f4f6] text-[#111827] py-24 px-6">
+
+<div class="max-w-7xl mx-auto">
+
+<h2 class="text-5xl font-black uppercase mb-16 border-l-8 border-[#111827] pl-4">
+
+Weekly Nutrition Tracker
+
+</h2>
+
+<div class="bg-white p-8 rounded-3xl shadow-2xl mb-10">
+
+<div class="grid md:grid-cols-3 gap-6">
+
+<div>
+<label class="block mb-2 font-bold uppercase text-sm">
+Usia
+</label>
+
+<input
+type="number"
+id="trackerAge"
+placeholder="Masukkan usia"
+class="w-full p-4 rounded-xl border border-gray-300"
+>
+</div>
+
+<div>
+<label class="block mb-2 font-bold uppercase text-sm">
+Standar Kalori
+</label>
+
+<input
+type="text"
+id="calorieStandard"
+readonly
+class="w-full p-4 rounded-xl bg-gray-100 border border-gray-300"
+>
+</div>
+
+<div class="flex items-end">
+
+<button
+onclick="setNutritionStandard()"
+class="w-full bg-[#111827] text-white py-4 rounded-xl font-black uppercase tracking-widest hover:bg-gray-800 transition">
+
+Set Standard
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- TABLE -->
+<div class="bg-white p-8 rounded-3xl shadow-2xl overflow-x-auto">
+
+<table class="w-full text-sm">
+
+<thead>
+
+<tr class="border-b">
+
+<th class="p-3 text-left">Hari</th>
+<th class="p-3">Kalori</th>
+<th class="p-3">Protein</th>
+<th class="p-3">Karbo</th>
+<th class="p-3">Lemak</th>
+
+</tr>
+
+</thead>
+
+<tbody id="nutritionInputs"></tbody>
+
+</table>
+
+<button
+onclick="generateWeeklyAnalysis()"
+class="mt-8 bg-[#111827] text-white px-8 py-4 rounded-xl font-bold uppercase tracking-widest hover:bg-gray-800 transition">
+
+Generate Analysis
+
+</button>
+
+</div>
+
+<!-- RESULT -->
+<div id="weeklyResult"
+class="mt-10 bg-white p-8 rounded-3xl shadow-2xl hidden">
+
+<h3 class="text-3xl font-black uppercase mb-8">
+Weekly Analysis Result
+</h3>
+
+<canvas id="weeklyChart" height="100"></canvas>
+
+<div id="weeklyConclusion"
+class="mt-8 p-6 rounded-2xl bg-gray-100 leading-relaxed text-sm">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-gray-800 py-10 text-center text-gray-500 text-sm uppercase tracking-[0.3em]">
+
+© 2026 sportHealth
+
+</footer>
+
+<script>
+
+/* ================= BODY ANALYSIS ================= */
+
+function analyzeHealth(){
+
+const name = document.getElementById('name').value;
+const age = Number(document.getElementById('age').value);
+const height = Number(document.getElementById('height').value);
+const weight = Number(document.getElementById('weight').value);
+const activity = Number(document.getElementById('activity').value);
+
+const caloriesInput =
+Number(document.getElementById('dailyCalories').value);
+
+const protein =
+Number(document.getElementById('protein').value);
+
+const carbs =
+Number(document.getElementById('carbs').value);
+
+const fat =
+Number(document.getElementById('fat').value);
+
+/* BMI */
+
+const bmi =
+weight / ((height/100)*(height/100));
+
+/* BMR */
+
+const bmr =
+(10 * weight) +
+(6.25 * height) -
+(5 * age) + 5;
+
+/* DAILY NEEDS */
+
+const dailyCalories =
+Math.round(bmr * activity);
+
+/* STANDAR NUTRISI */
+
+const proteinNeed =
+Math.round(weight * 1.5);
+
+const fatNeed =
+Math.round(weight * 0.8);
+
+const carbNeed =
+Math.round((dailyCalories * 0.55) / 4);
+
+/* MINGGUAN */
+
+const weeklyCalories =
+dailyCalories * 7;
+
+const weeklyProtein =
+proteinNeed * 7;
+
+const weeklyCarbs =
+carbNeed * 7;
+
+const weeklyFat =
+fatNeed * 7;
+
+/* BMI STATUS */
+
+let bmiStatus = '';
+
+if(bmi < 18.5){
+bmiStatus = 'Berat badan kurang';
+}
+else if(bmi < 25){
+bmiStatus = 'Ideal';
+}
+else if(bmi < 30){
+bmiStatus = 'Kelebihan berat badan';
+}
+else{
+bmiStatus = 'Obesitas';
+}
+
+/* STATUS */
+
+let calorieStatus = '';
+let proteinStatus = '';
+let carbStatus = '';
+let fatStatus = '';
+
+if(caloriesInput < dailyCalories){
+calorieStatus = 'Kalori masih kurang';
+}
+else if(caloriesInput > dailyCalories + 300){
+calorieStatus = 'Kalori terlalu berlebih';
+}
+else{
+calorieStatus = 'Kalori sudah sesuai';
+}
+
+if(protein < proteinNeed){
+proteinStatus = 'Protein masih kurang';
+}
+else{
+proteinStatus = 'Protein sudah baik';
+}
+
+if(carbs < carbNeed){
+carbStatus = 'Karbohidrat masih kurang';
+}
+else{
+carbStatus = 'Karbohidrat sudah cukup';
+}
+
+if(fat < fatNeed){
+fatStatus = 'Lemak sehat masih kurang';
+}
+else{
+fatStatus = 'Lemak sudah sesuai';
+}
+
+/* SARAN */
+
+let suggestion = '';
+
+if(caloriesInput < dailyCalories){
+suggestion +=
+'Tambahkan asupan makanan sehat dan karbohidrat kompleks.<br>';
+}
+
+if(protein < proteinNeed){
+suggestion +=
+'Tingkatkan protein seperti telur, ayam, ikan, susu, atau tempe.<br>';
+}
+
+if(carbs < carbNeed){
+suggestion +=
+'Tambahkan karbohidrat untuk energi aktivitas harian.<br>';
+}
+
+if(fat < fatNeed){
+suggestion +=
+'Tambahkan lemak sehat seperti alpukat dan kacang-kacangan.<br>';
+}
+
+if(
+caloriesInput >= dailyCalories &&
+protein >= proteinNeed &&
+carbs >= carbNeed &&
+fat >= fatNeed
+){
+suggestion =
+'Asupan nutrisi harian sudah sesuai standar dan baik dijaga selama 1 minggu.';
+}
+
+/* RESULT */
+
+document.getElementById('result').innerHTML = `
+
+<div class="bg-gray-100 p-5 rounded-xl">
+
+<p class="text-xs uppercase text-gray-500">
+Nama
+</p>
+
+<p class="text-2xl font-black">
+${name}
+</p>
+
+</div>
+
+<div class="bg-gray-100 p-5 rounded-xl">
+
+<p class="text-xs uppercase text-gray-500">
+BMI
+</p>
+
+<p class="text-2xl font-black">
+${bmi.toFixed(1)}
+</p>
+
+<p class="mt-2">
+${bmiStatus}
+</p>
+
+</div>
+
+<div class="bg-gray-100 p-5 rounded-xl">
+
+<p class="font-bold mb-4">
+Standar Nutrisi Harian
+</p>
+
+<ul class="space-y-2">
+
+<li>Kalori : <b>${dailyCalories} kcal</b></li>
+
+<li>Protein : <b>${proteinNeed} g</b></li>
+
+<li>Karbohidrat : <b>${carbNeed} g</b></li>
+
+<li>Lemak : <b>${fatNeed} g</b></li>
+
+</ul>
+
+</div>
+
+<div class="bg-gray-100 p-5 rounded-xl">
+
+<p class="font-bold mb-4">
+Target Nutrisi Mingguan
+</p>
+
+<ul class="space-y-2">
+
+<li>Kalori Mingguan : <b>${weeklyCalories} kcal</b></li>
+
+<li>Protein Mingguan : <b>${weeklyProtein} g</b></li>
+
+<li>Karbohidrat Mingguan : <b>${weeklyCarbs} g</b></li>
+
+<li>Lemak Mingguan : <b>${weeklyFat} g</b></li>
+
+</ul>
+
+</div>
+
+<div class="bg-gray-100 p-5 rounded-xl">
+
+<p class="font-bold mb-4">
+Status Asupan Hari Ini
+</p>
+
+<ul class="space-y-2">
+
+<li>Kalori : ${calorieStatus}</li>
+
+<li>Protein : ${proteinStatus}</li>
+
+<li>Karbohidrat : ${carbStatus}</li>
+
+<li>Lemak : ${fatStatus}</li>
+
+</ul>
+
+</div>
+
+<div class="bg-green-100 border-l-4 border-green-500 p-5 rounded-xl">
+
+<p class="font-bold text-green-700 mb-3">
+Saran Otomatis
+</p>
+
+<p>
+${suggestion}
+</p>
+
+</div>
+
+`;
+
+}
+
+/* ================= WEEKLY TRACKER ================= */
+
+const days = [
+'Senin',
+'Selasa',
+'Rabu',
+'Kamis',
+'Jumat',
+'Sabtu',
+'Minggu'
+];
+
+const inputBody =
+document.getElementById('nutritionInputs');
+
+days.forEach((day, i) => {
+
+inputBody.innerHTML += `
+
+<tr class="border-b">
+
+<td class="p-3 font-bold">${day}</td>
+
+<td class="p-3">
+<input type="number" id="cal${i}"
+class="w-24 border rounded px-2 py-1">
+</td>
+
+<td class="p-3">
+<input type="number" id="pro${i}"
+class="w-24 border rounded px-2 py-1">
+</td>
+
+<td class="p-3">
+<input type="number" id="carb${i}"
+class="w-24 border rounded px-2 py-1">
+</td>
+
+<td class="p-3">
+<input type="number" id="fat${i}"
+class="w-24 border rounded px-2 py-1">
+</td>
+
+</tr>
+
+`;
+
+});
+
+let standardCalories = 0;
+let standardProtein = 0;
+let standardCarbs = 0;
+let standardFat = 0;
+
+function setNutritionStandard(){
+
+const age =
+Number(document.getElementById('trackerAge').value);
+
+if(age <= 12){
+
+standardCalories = 1800;
+standardProtein = 45;
+standardCarbs = 220;
+standardFat = 55;
+
+}
+else if(age <= 18){
+
+standardCalories = 2200;
+standardProtein = 65;
+standardCarbs = 300;
+standardFat = 70;
+
+}
+else if(age <= 40){
+
+standardCalories = 2500;
+standardProtein = 75;
+standardCarbs = 350;
+standardFat = 80;
+
+}
+else{
+
+standardCalories = 2200;
+standardProtein = 70;
+standardCarbs = 300;
+standardFat = 70;
+
+}
+
+document.getElementById('calorieStandard').value =
+standardCalories + ' kcal';
+
+alert('Standar nutrisi berhasil ditentukan.');
+
+}
+
+let weeklyChart;
+
+function generateWeeklyAnalysis(){
+
+if(standardCalories === 0){
+
+alert('Masukkan usia terlebih dahulu.');
+return;
+
+}
+
+const calories = [];
+const proteins = [];
+const carbs = [];
+const fats = [];
+
+for(let i=0;i<7;i++){
+
+calories.push(Number(document.getElementById(`cal${i}`).value)||0);
+
+proteins.push(Number(document.getElementById(`pro${i}`).value)||0);
+
+carbs.push(Number(document.getElementById(`carb${i}`).value)||0);
+
+fats.push(Number(document.getElementById(`fat${i}`).value)||0);
+
+}
+
+document.getElementById('weeklyResult')
+.classList.remove('hidden');
+
+if(weeklyChart){
+weeklyChart.destroy();
+}
+
+weeklyChart = new Chart(
+document.getElementById('weeklyChart'),
+{
+
+type:'line',
+
+data:{
+labels:['Sen','Sel','Rab','Kam','Jum','Sab','Min'],
+
+datasets:[
+
+{
+label:'Kalori',
+data:calories,
+borderWidth:3,
+tension:0.4
+},
+
+{
+label:'Protein',
+data:proteins,
+borderWidth:3,
+tension:0.4
+},
+
+{
+label:'Karbohidrat',
+data:carbs,
+borderWidth:3,
+tension:0.4
+},
+
+{
+label:'Lemak',
+data:fats,
+borderWidth:3,
+tension:0.4
+}
+
+]
+},
+
+options:{
+responsive:true
+}
+
+});
+
+const avgCalories =
+calories.reduce((a,b)=>a+b,0)/7;
+
+const avgProtein =
+proteins.reduce((a,b)=>a+b,0)/7;
+
+const avgCarbs =
+carbs.reduce((a,b)=>a+b,0)/7;
+
+const avgFat =
+fats.reduce((a,b)=>a+b,0)/7;
+
+let conclusion = '';
+
+if(avgCalories < standardCalories){
+conclusion += '• Kalori masih kurang.<br>';
+}else{
+conclusion += '• Kalori sudah sesuai.<br>';
+}
+
+if(avgProtein < standardProtein){
+conclusion += '• Protein masih kurang.<br>';
+}else{
+conclusion += '• Protein sudah baik.<br>';
+}
+
+if(avgCarbs < standardCarbs){
+conclusion += '• Karbohidrat masih kurang.<br>';
+}else{
+conclusion += '• Karbohidrat sudah cukup.<br>';
+}
+
+if(avgFat < standardFat){
+conclusion += '• Lemak sehat masih kurang.<br>';
+}else{
+conclusion += '• Lemak sudah sesuai.<br>';
+}
+
+if(
+avgCalories >= standardCalories &&
+avgProtein >= standardProtein &&
+avgCarbs >= standardCarbs &&
+avgFat >= standardFat
+){
+
+conclusion +=
+'<br><b>Kesimpulan:</b> Nutrisi mingguan sudah sesuai standar usia.';
+
+}
+else{
+
+conclusion +=
+'<br><b>Saran:</b> Tingkatkan pola makan seimbang dan tidur cukup.';
+
+}
+
+document.getElementById('weeklyConclusion')
+.innerHTML = conclusion;
+
+}
+
+</script>
+
+</body>
+</html>
